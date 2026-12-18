@@ -1,7 +1,7 @@
 <span align=center>
 
 **👋 Hi, I'm James!**
-<br />
+<br /><br />
 **I'm an AI developer tools engineer based in San Francisco and the Netherlands.**
 
   <h1 align="center">
